@@ -1,0 +1,140 @@
+{
+  "card_id": "LSL-0014",
+  "created_at": "2026-11-24T14:56:10.643Z",
+  "planet": {
+    "id": "hd20794d",
+    "display_name": "HD 20794 d",
+    "star_class": "G8V",
+    "teq_k": 388,
+    "mass_earth": 2.98,
+    "tidally_locked": false,
+    "descriptors": [
+      "cold air / ozone / metal",
+      "moderate, legible",
+      "fleeting",
+      "neutral"
+    ],
+    "earth_memory": "Ten minutes before a storm: ozone with a metal edge, and the certainty that something is arriving.",
+    "earth_memory_zh_tw": "",
+    "sensory_anchors": [
+      "Ozone in the nose before a dry seasonal front",
+      "The gust a train pushes onto the platform before it arrives",
+      "Tasting a cold iron railing in winter",
+      "The few days between seasons when the body has not caught up"
+    ],
+    "recommended_scent": "Ozonic accord",
+    "display_color": "#8B7D6B"
+  },
+  "odour_vector": {
+    "volatility": 0.5286,
+    "chemistry": 0.6878,
+    "intensity": 0.4769,
+    "valence": 0.3193,
+    "persistence": 0.2693
+  },
+  "planet_vector": {
+    "volatility": 0.651,
+    "chemistry": 0.923,
+    "intensity": 0.539,
+    "valence": 0.512,
+    "persistence": 0.315
+  },
+  "scores": [
+    {
+      "planet_id": "gj887b",
+      "display_name": "GJ 887 b",
+      "p": 0.1876
+    },
+    {
+      "planet_id": "hd20794d",
+      "display_name": "HD 20794 d",
+      "p": 0.477
+    },
+    {
+      "planet_id": "kepler22b",
+      "display_name": "Kepler-22 b",
+      "p": 0.0579
+    },
+    {
+      "planet_id": "kepler442b",
+      "display_name": "Kepler-442 b",
+      "p": 0.1516
+    },
+    {
+      "planet_id": "taucetf",
+      "display_name": "tau Cet f",
+      "p": 0.0669
+    },
+    {
+      "planet_id": "toi715b",
+      "display_name": "TOI-715 b",
+      "p": 0.0591
+    }
+  ],
+  "dialogue": "",
+  "poster": "posters/LSL-0014.jpg",
+  "tui": {
+    "part1": {
+      "sample_id": "LSL-0014",
+      "timestamp": "2026-12-03T18:28:30.352829Z",
+      "input": "CAT URINE",
+      "count": 1.0,
+      "last_time": 4.597,
+      "total_actions": 1.0,
+      "changes": 0.0,
+      "unique_choices": 1.0,
+      "target_tags": "1|3",
+      "selected_tags": "2"
+    },
+    "part2": {
+      "sample_id": "LSL-0014",
+      "timestamp": "2026-12-03T18:28:35.604473Z",
+      "session_time": 2.977,
+      "water": 83.675461,
+      "soil": 59.139782,
+      "forest": 99.608994,
+      "flower": 30.79179,
+      "fire": 0.0,
+      "mineral": 0.488759,
+      "overall": 45.617466,
+      "slider_actions": 2.0,
+      "value_changes": 81.0,
+      "direction_changes": 0.0,
+      "total_travel": 146.725296,
+      "stabilisation_time": 0.548
+    },
+    "part3": {
+      "sample_id": "LSL-0014",
+      "timestamp": "2026-12-03T18:28:56.613272Z",
+      "session_time": 8.092,
+      "grid_cols": 50.0,
+      "grid_rows": 50.0,
+      "total_strokes": 6.0,
+      "total_points": 261.0,
+      "unique_cells": 312.0,
+      "coverage_ratio": 0.1248,
+      "total_density": 10443.257813,
+      "mean_density": 33.471981,
+      "max_density": 144.0,
+      "revisit_count": 250.0,
+      "dwell_time": 0.181,
+      "path_length": 105.478714,
+      "direction_changes": 25.0,
+      "centroid_x": 0.482484,
+      "centroid_y": 0.557246,
+      "bounding_width": 0.46,
+      "bounding_height": 0.64,
+      "erase_actions": 0.0,
+      "reset_count": 0.0
+    }
+  },
+  "assets": {
+    "pom": "pom/LSL-0014.png",
+    "drawing": "drawings/LSL-0014.png"
+  },
+  "source": {
+    "revision": "b7271cff37aab2a227b0ce34a30d4c048039a89f7a46080da7f715846216e11e",
+    "generation_key": "4997ef702ec16bab07949f6256bae0ed695cf4a6c669e99b658c6fbc3306269e",
+    "image_sha256": "1732b8f7ee2f1d874b97af1d6d5b11af26e2fcd7c94159e5568876202d3f03b1"
+  }
+}
