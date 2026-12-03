@@ -1,0 +1,140 @@
+{
+  "card_id": "LSL-0026",
+  "created_at": "2026-11-25T12:37:44.316Z",
+  "planet": {
+    "id": "toi715b",
+    "display_name": "TOI-715 b",
+    "star_class": "M4V",
+    "teq_k": 234,
+    "mass_earth": 3.02,
+    "tidally_locked": true,
+    "descriptors": [
+      "sulphurous / struck match / onsen egg",
+      "faint, near-odourless",
+      "fleeting",
+      "aversive"
+    ],
+    "earth_memory": "A frozen hot spring: the sulphur is still there, locked under the cold, and it only seeps out if you lean in.",
+    "earth_memory_zh_tw": "",
+    "sensory_anchors": [
+      "A cold onsen egg the moment the shell breaks",
+      "An unventilated basement — damp concrete and rust",
+      "Winter breath that hangs in front of you instead of dispersing",
+      "The stillness after snow stops, when every smell has been drawn out of the air"
+    ],
+    "recommended_scent": "",
+    "display_color": "#B0304A"
+  },
+  "odour_vector": {
+    "volatility": 0.0562,
+    "chemistry": 0.1873,
+    "intensity": 0.3838,
+    "valence": 0.418,
+    "persistence": 0.2202
+  },
+  "planet_vector": {
+    "volatility": 0.145,
+    "chemistry": 0.029,
+    "intensity": 0.212,
+    "valence": 0.202,
+    "persistence": 0.539
+  },
+  "scores": [
+    {
+      "planet_id": "gj887b",
+      "display_name": "GJ 887 b",
+      "p": 0.0941
+    },
+    {
+      "planet_id": "hd20794d",
+      "display_name": "HD 20794 d",
+      "p": 0.0555
+    },
+    {
+      "planet_id": "kepler22b",
+      "display_name": "Kepler-22 b",
+      "p": 0.0294
+    },
+    {
+      "planet_id": "kepler442b",
+      "display_name": "Kepler-442 b",
+      "p": 0.3246
+    },
+    {
+      "planet_id": "taucetf",
+      "display_name": "tau Cet f",
+      "p": 0.0711
+    },
+    {
+      "planet_id": "toi715b",
+      "display_name": "TOI-715 b",
+      "p": 0.4252
+    }
+  ],
+  "dialogue": "",
+  "poster": "posters/LSL-0026.jpg",
+  "tui": {
+    "part1": {
+      "sample_id": "LSL-0026",
+      "timestamp": "2026-12-03T18:49:03.705997Z",
+      "input": "CAT URINE",
+      "count": 1.0,
+      "last_time": 42.205002,
+      "total_actions": 1.0,
+      "changes": 0.0,
+      "unique_choices": 1.0,
+      "target_tags": "1|3",
+      "selected_tags": "2"
+    },
+    "part2": {
+      "sample_id": "LSL-0026",
+      "timestamp": "2026-12-03T18:49:48.632358Z",
+      "session_time": 22.118999,
+      "water": 93.059631,
+      "soil": 58.553272,
+      "forest": 73.802544,
+      "flower": 47.214077,
+      "fire": 55.718475,
+      "mineral": 27.174976,
+      "overall": 59.25383,
+      "slider_actions": 8.0,
+      "value_changes": 166.0,
+      "direction_changes": 6.0,
+      "total_travel": 399.120331,
+      "stabilisation_time": 1.568
+    },
+    "part3": {
+      "sample_id": "LSL-0026",
+      "timestamp": "2026-12-03T18:50:29.637866Z",
+      "session_time": 9.971,
+      "grid_cols": 50.0,
+      "grid_rows": 50.0,
+      "total_strokes": 8.0,
+      "total_points": 440.0,
+      "unique_cells": 319.0,
+      "coverage_ratio": 0.1276,
+      "total_density": 17498.515625,
+      "mean_density": 54.854282,
+      "max_density": 255.0,
+      "revisit_count": 423.0,
+      "dwell_time": 0.51,
+      "path_length": 125.721359,
+      "direction_changes": 43.0,
+      "centroid_x": 0.480593,
+      "centroid_y": 0.592309,
+      "bounding_width": 0.66,
+      "bounding_height": 0.66,
+      "erase_actions": 0.0,
+      "reset_count": 0.0
+    }
+  },
+  "assets": {
+    "pom": "pom/LSL-0026.png",
+    "drawing": "drawings/LSL-0026.png"
+  },
+  "source": {
+    "revision": "868d685e161fb3fe9bbc7bb0ae63f2959766a186fddc9814fbc97a75a36b5695",
+    "generation_key": "0bbdacb5d9a5889ba40263737677c0bcbefab1095b973769f104ae15d9241d87",
+    "image_sha256": "f755be0081c153b32a1a2bca6415cb403fda45000d53ec9b00efd7e6caa8445c"
+  }
+}
