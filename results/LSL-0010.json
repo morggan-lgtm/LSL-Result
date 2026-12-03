@@ -30,7 +30,7 @@
     "chemistry": 0.2898,
     "intensity": 0.6079,
     "valence": 0.449,
-    "persistence": 0.1066
+    "persistence": 0.1052
   },
   "planet_vector": {
     "volatility": 0.144,
@@ -43,32 +43,32 @@
     {
       "planet_id": "gj887b",
       "display_name": "GJ 887 b",
-      "p": 0.149
+      "p": 0.1492
     },
     {
       "planet_id": "hd20794d",
       "display_name": "HD 20794 d",
-      "p": 0.1141
+      "p": 0.1143
     },
     {
       "planet_id": "kepler22b",
       "display_name": "Kepler-22 b",
-      "p": 0.0499
+      "p": 0.0498
     },
     {
       "planet_id": "kepler442b",
       "display_name": "Kepler-442 b",
-      "p": 0.3244
+      "p": 0.3243
     },
     {
       "planet_id": "taucetf",
       "display_name": "tau Cet f",
-      "p": 0.0914
+      "p": 0.0913
     },
     {
       "planet_id": "toi715b",
       "display_name": "TOI-715 b",
-      "p": 0.2712
+      "p": 0.2711
     }
   ],
   "dialogue": "",
@@ -133,7 +133,7 @@
     "drawing": "drawings/LSL-0010.png"
   },
   "source": {
-    "revision": "a9e4eb0f0971028e15e707d94268e7eb6137c93cce96084eb4d2fa60e3ebe2f7",
+    "revision": "cfd71bb8db4d581205c170619922964da61eac1a978ae247f3f403a645a80bde",
     "generation_key": "d3924c36fe270855ca604a378a878f7d90fc0d70ad672d06e385efdf9f6365ce",
     "image_sha256": "031af07a54a1a19d865600b1ba3f4b6dd895706fe7c5bfbff0089e8df421d8b0"
   }
