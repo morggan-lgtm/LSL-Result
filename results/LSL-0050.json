@@ -1,74 +1,74 @@
 {
   "card_id": "LSL-0050",
-  "created_at": "2026-11-24T14:09:18.250Z",
+  "created_at": "2026-11-24T15:12:56.509Z",
   "planet": {
-    "id": "gj887b",
-    "display_name": "GJ 887 b",
-    "star_class": "M2V",
-    "teq_k": 426,
-    "mass_earth": 3.9,
-    "tidally_locked": true,
+    "id": "hd20794d",
+    "display_name": "HD 20794 d",
+    "star_class": "G8V",
+    "teq_k": 388,
+    "mass_earth": 2.98,
+    "tidally_locked": false,
     "descriptors": [
-      "sulphurous / struck match / onsen egg",
-      "pungent, oppressive",
+      "cold air / ozone / metal",
+      "moderate, legible",
       "fleeting",
-      "aversive"
+      "neutral"
     ],
-    "earth_memory": "Downwind of a hot spring: sulphur vapour hits your face and you hold your breath before you decide to.",
+    "earth_memory": "Ten minutes before a storm: ozone with a metal edge, and the certainty that something is arriving.",
     "earth_memory_zh_tw": "",
     "sensory_anchors": [
-      "White steam at Beitou Thermal Valley — the instant the airway tightens",
-      "The half-second after a match is struck",
-      "Heat rising off summer asphalt: hot, dry, nowhere to step back to",
-      "Odourant added to leaking gas — the body reacts before the mind names it"
+      "Ozone in the nose before a dry seasonal front",
+      "The gust a train pushes onto the platform before it arrives",
+      "Tasting a cold iron railing in winter",
+      "The few days between seasons when the body has not caught up"
     ],
-    "recommended_scent": "Rotten egg",
-    "display_color": "#C1440E"
+    "recommended_scent": "Ozonic accord",
+    "display_color": "#8B7D6B"
   },
   "odour_vector": {
     "volatility": 0.788,
-    "chemistry": 0.4397,
+    "chemistry": 0.6738,
     "intensity": 0.7191,
     "valence": 0.5783,
     "persistence": 0.4986
   },
   "planet_vector": {
-    "volatility": 0.756,
-    "chemistry": 0.265,
-    "intensity": 0.66,
-    "valence": 0.087,
-    "persistence": 0.353
+    "volatility": 0.651,
+    "chemistry": 0.923,
+    "intensity": 0.539,
+    "valence": 0.512,
+    "persistence": 0.315
   },
   "scores": [
     {
       "planet_id": "gj887b",
       "display_name": "GJ 887 b",
-      "p": 0.3661
+      "p": 0.1843
     },
     {
       "planet_id": "hd20794d",
       "display_name": "HD 20794 d",
-      "p": 0.3344
+      "p": 0.5424
     },
     {
       "planet_id": "kepler22b",
       "display_name": "Kepler-22 b",
-      "p": 0.0874
+      "p": 0.1131
     },
     {
       "planet_id": "kepler442b",
       "display_name": "Kepler-442 b",
-      "p": 0.1079
+      "p": 0.0838
     },
     {
       "planet_id": "taucetf",
       "display_name": "tau Cet f",
-      "p": 0.0426
+      "p": 0.0459
     },
     {
       "planet_id": "toi715b",
       "display_name": "TOI-715 b",
-      "p": 0.0616
+      "p": 0.0305
     }
   ],
   "dialogue": "",
@@ -133,8 +133,8 @@
     "drawing": "drawings/LSL-0050.png"
   },
   "source": {
-    "revision": "123b6afacbc450685557d820ab06d51ff503749bddf59fcbac7bfe9cbf3d03f4",
-    "generation_key": "911c04ce16b60efd99766212aab3f983878f754713139805b7640bb395b75b92",
-    "image_sha256": "06adf0e2d5446677c8a2fee94a704d6bc7f81abb0966fd5a788332177318fc5e"
+    "revision": "896cba58e26c765821e13709dc9ee130f6948cd48536cec4bf3bf563422733d8",
+    "generation_key": "ee8ba44085b7f6c260d42a317483117f89207d66b08afcd58daf530633355eb3",
+    "image_sha256": "d4f715484ae14af42f02c14994ec3354b872af14a96188ba557ccd0ad2645689"
   }
 }
