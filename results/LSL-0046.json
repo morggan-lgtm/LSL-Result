@@ -1,0 +1,140 @@
+{
+  "card_id": "LSL-0046",
+  "created_at": "2026-11-25T12:08:41.550Z",
+  "planet": {
+    "id": "toi715b",
+    "display_name": "TOI-715 b",
+    "star_class": "M4V",
+    "teq_k": 234,
+    "mass_earth": 3.02,
+    "tidally_locked": true,
+    "descriptors": [
+      "sulphurous / struck match / onsen egg",
+      "faint, near-odourless",
+      "fleeting",
+      "aversive"
+    ],
+    "earth_memory": "A frozen hot spring: the sulphur is still there, locked under the cold, and it only seeps out if you lean in.",
+    "earth_memory_zh_tw": "",
+    "sensory_anchors": [
+      "A cold onsen egg the moment the shell breaks",
+      "An unventilated basement — damp concrete and rust",
+      "Winter breath that hangs in front of you instead of dispersing",
+      "The stillness after snow stops, when every smell has been drawn out of the air"
+    ],
+    "recommended_scent": "",
+    "display_color": "#B0304A"
+  },
+  "odour_vector": {
+    "volatility": 0.0243,
+    "chemistry": 0.2292,
+    "intensity": 0.2292,
+    "valence": 0.4009,
+    "persistence": 0.4272
+  },
+  "planet_vector": {
+    "volatility": 0.145,
+    "chemistry": 0.029,
+    "intensity": 0.212,
+    "valence": 0.202,
+    "persistence": 0.539
+  },
+  "scores": [
+    {
+      "planet_id": "gj887b",
+      "display_name": "GJ 887 b",
+      "p": 0.0452
+    },
+    {
+      "planet_id": "hd20794d",
+      "display_name": "HD 20794 d",
+      "p": 0.0318
+    },
+    {
+      "planet_id": "kepler22b",
+      "display_name": "Kepler-22 b",
+      "p": 0.0276
+    },
+    {
+      "planet_id": "kepler442b",
+      "display_name": "Kepler-442 b",
+      "p": 0.3483
+    },
+    {
+      "planet_id": "taucetf",
+      "display_name": "tau Cet f",
+      "p": 0.0832
+    },
+    {
+      "planet_id": "toi715b",
+      "display_name": "TOI-715 b",
+      "p": 0.464
+    }
+  ],
+  "dialogue": "",
+  "poster": "posters/LSL-0046.jpg",
+  "tui": {
+    "part1": {
+      "sample_id": "LSL-0046",
+      "timestamp": "2026-12-04T15:07:48.189935Z",
+      "input": "CHEMICAL SUBSTANCES",
+      "count": 1.0,
+      "last_time": 75.199997,
+      "total_actions": 1.0,
+      "changes": 0.0,
+      "unique_choices": 1.0,
+      "target_tags": "1|3",
+      "selected_tags": "5"
+    },
+    "part2": {
+      "sample_id": "LSL-0046",
+      "timestamp": "2026-12-04T15:08:52.750068Z",
+      "session_time": 48.536999,
+      "water": 55.229717,
+      "soil": 36.070381,
+      "forest": 64.80938,
+      "flower": 23.558163,
+      "fire": 2.052786,
+      "mineral": 11.339199,
+      "overall": 32.176601,
+      "slider_actions": 14.0,
+      "value_changes": 242.0,
+      "direction_changes": 6.0,
+      "total_travel": 405.767334,
+      "stabilisation_time": 1.123
+    },
+    "part3": {
+      "sample_id": "LSL-0046",
+      "timestamp": "2026-12-04T15:09:26.246071Z",
+      "session_time": 14.99,
+      "grid_cols": 50.0,
+      "grid_rows": 50.0,
+      "total_strokes": 6.0,
+      "total_points": 715.0,
+      "unique_cells": 833.0,
+      "coverage_ratio": 0.3332,
+      "total_density": 72124.296875,
+      "mean_density": 86.583786,
+      "max_density": 255.0,
+      "revisit_count": 707.0,
+      "dwell_time": 1.048,
+      "path_length": 214.205719,
+      "direction_changes": 108.0,
+      "centroid_x": 0.624882,
+      "centroid_y": 0.694195,
+      "bounding_width": 0.9,
+      "bounding_height": 0.7,
+      "erase_actions": 0.0,
+      "reset_count": 0.0
+    }
+  },
+  "assets": {
+    "pom": "pom/LSL-0046.png",
+    "drawing": "drawings/LSL-0046.png"
+  },
+  "source": {
+    "revision": "a9e27c3b7f9ea982e52bffab5761aed3ee1001340095be50ba66b4f40de4e949",
+    "generation_key": "05bcf500290da8443c28a85a3ba5fad0681e96cfd34d6b44b6f17e6318fe2e65",
+    "image_sha256": "e93bb783fb025684d9309b574b402565d9c690e253195d30b17990e313b7b167"
+  }
+}
