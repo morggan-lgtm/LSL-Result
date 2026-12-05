@@ -1,0 +1,140 @@
+{
+  "card_id": "LSL-0057",
+  "created_at": "2026-11-24T14:26:09.019Z",
+  "planet": {
+    "id": "gj887b",
+    "display_name": "GJ 887 b",
+    "star_class": "M2V",
+    "teq_k": 426,
+    "mass_earth": 3.9,
+    "tidally_locked": true,
+    "descriptors": [
+      "sulphurous / struck match / onsen egg",
+      "pungent, oppressive",
+      "fleeting",
+      "aversive"
+    ],
+    "earth_memory": "Downwind of a hot spring: sulphur vapour hits your face and you hold your breath before you decide to.",
+    "earth_memory_zh_tw": "",
+    "sensory_anchors": [
+      "White steam at Beitou Thermal Valley — the instant the airway tightens",
+      "The half-second after a match is struck",
+      "Heat rising off summer asphalt: hot, dry, nowhere to step back to",
+      "Odourant added to leaking gas — the body reacts before the mind names it"
+    ],
+    "recommended_scent": "Rotten egg",
+    "display_color": "#C1440E"
+  },
+  "odour_vector": {
+    "volatility": 0.4459,
+    "chemistry": 0.3757,
+    "intensity": 0.3923,
+    "valence": 0.1598,
+    "persistence": 0.1114
+  },
+  "planet_vector": {
+    "volatility": 0.756,
+    "chemistry": 0.265,
+    "intensity": 0.66,
+    "valence": 0.087,
+    "persistence": 0.353
+  },
+  "scores": [
+    {
+      "planet_id": "gj887b",
+      "display_name": "GJ 887 b",
+      "p": 0.3961
+    },
+    {
+      "planet_id": "hd20794d",
+      "display_name": "HD 20794 d",
+      "p": 0.1558
+    },
+    {
+      "planet_id": "kepler22b",
+      "display_name": "Kepler-22 b",
+      "p": 0.0251
+    },
+    {
+      "planet_id": "kepler442b",
+      "display_name": "Kepler-442 b",
+      "p": 0.1688
+    },
+    {
+      "planet_id": "taucetf",
+      "display_name": "tau Cet f",
+      "p": 0.0456
+    },
+    {
+      "planet_id": "toi715b",
+      "display_name": "TOI-715 b",
+      "p": 0.2086
+    }
+  ],
+  "dialogue": "",
+  "poster": "posters/LSL-0057.jpg",
+  "tui": {
+    "part1": {
+      "sample_id": "LSL-0057",
+      "timestamp": "2026-12-05T14:30:16.86373Z",
+      "input": "SMOKING",
+      "count": 2.0,
+      "last_time": 81.336998,
+      "total_actions": 2.0,
+      "changes": 1.0,
+      "unique_choices": 2.0,
+      "target_tags": "1|3",
+      "selected_tags": "4"
+    },
+    "part2": {
+      "sample_id": "LSL-0057",
+      "timestamp": "2026-12-05T14:30:45.741542Z",
+      "session_time": 11.23,
+      "water": 0.0,
+      "soil": 38.905178,
+      "forest": 20.430107,
+      "flower": 59.433044,
+      "fire": 0.0,
+      "mineral": 0.0,
+      "overall": 19.794722,
+      "slider_actions": 8.0,
+      "value_changes": 109.0,
+      "direction_changes": 0.0,
+      "total_travel": 125.806435,
+      "stabilisation_time": 2.664
+    },
+    "part3": {
+      "sample_id": "LSL-0057",
+      "timestamp": "2026-12-05T14:31:41.76827Z",
+      "session_time": 31.030001,
+      "grid_cols": 50.0,
+      "grid_rows": 50.0,
+      "total_strokes": 15.0,
+      "total_points": 425.0,
+      "unique_cells": 353.0,
+      "coverage_ratio": 0.1412,
+      "total_density": 16554.988281,
+      "mean_density": 46.897984,
+      "max_density": 255.0,
+      "revisit_count": 397.0,
+      "dwell_time": 0.571,
+      "path_length": 124.44928,
+      "direction_changes": 59.0,
+      "centroid_x": 0.509154,
+      "centroid_y": 0.478794,
+      "bounding_width": 0.6,
+      "bounding_height": 0.62,
+      "erase_actions": 0.0,
+      "reset_count": 0.0
+    }
+  },
+  "assets": {
+    "pom": "pom/LSL-0057.png",
+    "drawing": "drawings/LSL-0057.png"
+  },
+  "source": {
+    "revision": "226d8c98c5a575a0f8d7a18b247c6319561e29d17b23037d7583d74f47dd38b2",
+    "generation_key": "1c971bded8ce9b1b7ffd3835c204f9b7f47e503c9bfc44f6fcc351e0bd756e81",
+    "image_sha256": "be6a68af1fe36019730bd8d36df84beae7caa4b8a626d19c30f91a7024438e19"
+  }
+}
