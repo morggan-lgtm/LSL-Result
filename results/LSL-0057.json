@@ -1,74 +1,74 @@
 {
   "card_id": "LSL-0057",
-  "created_at": "2026-11-24T14:26:09.019Z",
+  "created_at": "2026-11-25T11:56:10.381Z",
   "planet": {
-    "id": "gj887b",
-    "display_name": "GJ 887 b",
-    "star_class": "M2V",
-    "teq_k": 426,
-    "mass_earth": 3.9,
+    "id": "toi715b",
+    "display_name": "TOI-715 b",
+    "star_class": "M4V",
+    "teq_k": 234,
+    "mass_earth": 3.02,
     "tidally_locked": true,
     "descriptors": [
       "sulphurous / struck match / onsen egg",
-      "pungent, oppressive",
+      "faint, near-odourless",
       "fleeting",
       "aversive"
     ],
-    "earth_memory": "Downwind of a hot spring: sulphur vapour hits your face and you hold your breath before you decide to.",
+    "earth_memory": "A frozen hot spring: the sulphur is still there, locked under the cold, and it only seeps out if you lean in.",
     "earth_memory_zh_tw": "",
     "sensory_anchors": [
-      "White steam at Beitou Thermal Valley — the instant the airway tightens",
-      "The half-second after a match is struck",
-      "Heat rising off summer asphalt: hot, dry, nowhere to step back to",
-      "Odourant added to leaking gas — the body reacts before the mind names it"
+      "A cold onsen egg the moment the shell breaks",
+      "An unventilated basement — damp concrete and rust",
+      "Winter breath that hangs in front of you instead of dispersing",
+      "The stillness after snow stops, when every smell has been drawn out of the air"
     ],
-    "recommended_scent": "Rotten egg",
-    "display_color": "#C1440E"
+    "recommended_scent": "",
+    "display_color": "#B0304A"
   },
   "odour_vector": {
     "volatility": 0.3459,
-    "chemistry": 0.3795,
-    "intensity": 0.3923,
+    "chemistry": 0.2881,
+    "intensity": 0.2703,
     "valence": 0.1797,
     "persistence": 0.1215
   },
   "planet_vector": {
-    "volatility": 0.756,
-    "chemistry": 0.265,
-    "intensity": 0.66,
-    "valence": 0.087,
-    "persistence": 0.353
+    "volatility": 0.145,
+    "chemistry": 0.029,
+    "intensity": 0.212,
+    "valence": 0.202,
+    "persistence": 0.539
   },
   "scores": [
     {
       "planet_id": "gj887b",
       "display_name": "GJ 887 b",
-      "p": 0.3043
+      "p": 0.251
     },
     {
       "planet_id": "hd20794d",
       "display_name": "HD 20794 d",
-      "p": 0.1449
+      "p": 0.101
     },
     {
       "planet_id": "kepler22b",
       "display_name": "Kepler-22 b",
-      "p": 0.0286
+      "p": 0.0224
     },
     {
       "planet_id": "kepler442b",
       "display_name": "Kepler-442 b",
-      "p": 0.2129
+      "p": 0.2216
     },
     {
       "planet_id": "taucetf",
       "display_name": "tau Cet f",
-      "p": 0.0575
+      "p": 0.0523
     },
     {
       "planet_id": "toi715b",
       "display_name": "TOI-715 b",
-      "p": 0.2519
+      "p": 0.3516
     }
   ],
   "dialogue": "",
@@ -133,8 +133,8 @@
     "drawing": "drawings/LSL-0057.png"
   },
   "source": {
-    "revision": "88e7290ef682afd8180a4e2c770951c087482c24449539853a8cd50f17d1d6c1",
-    "generation_key": "1c971bded8ce9b1b7ffd3835c204f9b7f47e503c9bfc44f6fcc351e0bd756e81",
-    "image_sha256": "be6a68af1fe36019730bd8d36df84beae7caa4b8a626d19c30f91a7024438e19"
+    "revision": "e9a4d9bf7a0075728e003c0f67955a1e2aff8653583d5579d75afa1a15160cb4",
+    "generation_key": "518ee06d1be2d2b16d4ea841ef603555d4e0556cc61e5ed115ed2eea5f30be7c",
+    "image_sha256": "d4f13539b32b8fec347e3ed9acf1618858332e78179d912ff73d093b016eff1f"
   }
 }
