@@ -1,0 +1,140 @@
+{
+  "card_id": "LSL-0053",
+  "created_at": "2026-11-24T16:57:10.101Z",
+  "planet": {
+    "id": "kepler442b",
+    "display_name": "Kepler-442 b",
+    "star_class": "K5V",
+    "teq_k": 233,
+    "mass_earth": 2.36,
+    "tidally_locked": false,
+    "descriptors": [
+      "mineral / oxidised iron / cold clay",
+      "moderate",
+      "lingering",
+      "neutral-slightly pleasant"
+    ],
+    "earth_memory": "A K-dwarf's amber light over a cool oxidised plain: iron-rich clay, a mineral smell that stays low and even.",
+    "earth_memory_zh_tw": "",
+    "sensory_anchors": [
+      "Damp red clay after rain",
+      "Cold iron railings in autumn",
+      "A quarry at dusk, dust settling",
+      "Old terracotta kept in shade"
+    ],
+    "recommended_scent": "Wet soil",
+    "display_color": "#A0522D"
+  },
+  "odour_vector": {
+    "volatility": 0.0495,
+    "chemistry": 0.4061,
+    "intensity": 0.251,
+    "valence": 0.3653,
+    "persistence": 0.1996
+  },
+  "planet_vector": {
+    "volatility": 0.144,
+    "chemistry": 0.539,
+    "intensity": 0.173,
+    "valence": 0.609,
+    "persistence": 0.475
+  },
+  "scores": [
+    {
+      "planet_id": "gj887b",
+      "display_name": "GJ 887 b",
+      "p": 0.0662
+    },
+    {
+      "planet_id": "hd20794d",
+      "display_name": "HD 20794 d",
+      "p": 0.0726
+    },
+    {
+      "planet_id": "kepler22b",
+      "display_name": "Kepler-22 b",
+      "p": 0.0357
+    },
+    {
+      "planet_id": "kepler442b",
+      "display_name": "Kepler-442 b",
+      "p": 0.4473
+    },
+    {
+      "planet_id": "taucetf",
+      "display_name": "tau Cet f",
+      "p": 0.1154
+    },
+    {
+      "planet_id": "toi715b",
+      "display_name": "TOI-715 b",
+      "p": 0.2627
+    }
+  ],
+  "dialogue": "",
+  "poster": "posters/LSL-0053.jpg",
+  "tui": {
+    "part1": {
+      "sample_id": "LSL-0053",
+      "timestamp": "2026-12-05T13:48:15.396753Z",
+      "input": "THUNDERSTORM",
+      "count": 1.0,
+      "last_time": 37.729,
+      "total_actions": 1.0,
+      "changes": 0.0,
+      "unique_choices": 1.0,
+      "target_tags": "1|3",
+      "selected_tags": "3"
+    },
+    "part2": {
+      "sample_id": "LSL-0053",
+      "timestamp": "2026-12-05T13:48:47.894749Z",
+      "session_time": 20.871,
+      "water": 13.782991,
+      "soil": 69.892471,
+      "forest": 59.433044,
+      "flower": 83.088951,
+      "fire": 0.0,
+      "mineral": 75.855324,
+      "overall": 50.342129,
+      "slider_actions": 6.0,
+      "value_changes": 174.0,
+      "direction_changes": 0.0,
+      "total_travel": 217.595306,
+      "stabilisation_time": 0.642
+    },
+    "part3": {
+      "sample_id": "LSL-0053",
+      "timestamp": "2026-12-05T13:49:42.81624Z",
+      "session_time": 13.154,
+      "grid_cols": 50.0,
+      "grid_rows": 50.0,
+      "total_strokes": 2.0,
+      "total_points": 382.0,
+      "unique_cells": 325.0,
+      "coverage_ratio": 0.13,
+      "total_density": 36271.277344,
+      "mean_density": 111.603928,
+      "max_density": 255.0,
+      "revisit_count": 381.0,
+      "dwell_time": 0.775,
+      "path_length": 78.242645,
+      "direction_changes": 29.0,
+      "centroid_x": 0.23651,
+      "centroid_y": 0.510164,
+      "bounding_width": 0.26,
+      "bounding_height": 0.7,
+      "erase_actions": 0.0,
+      "reset_count": 0.0
+    }
+  },
+  "assets": {
+    "pom": "pom/LSL-0053.png",
+    "drawing": "drawings/LSL-0053.png"
+  },
+  "source": {
+    "revision": "bda5985799a944e41c0964baed748965c8d86c5c9eeb4b7c5bda6138d87f386e",
+    "generation_key": "3d171d84f2dc8f384c7ad42b4ae7e397e5eeeee90add464e467ba3d7b2b548d1",
+    "image_sha256": "080fbe076d66780c5a562160e38b53326ff3355def24d42538aa3021db9319a7"
+  }
+}
