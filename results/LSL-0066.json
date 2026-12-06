@@ -1,74 +1,74 @@
 {
   "card_id": "LSL-0066",
-  "created_at": "2026-11-24T16:59:40.338Z",
+  "created_at": "2026-11-24T14:13:03.370Z",
   "planet": {
-    "id": "kepler442b",
-    "display_name": "Kepler-442 b",
-    "star_class": "K5V",
-    "teq_k": 233,
-    "mass_earth": 2.36,
-    "tidally_locked": false,
+    "id": "gj887b",
+    "display_name": "GJ 887 b",
+    "star_class": "M2V",
+    "teq_k": 426,
+    "mass_earth": 3.9,
+    "tidally_locked": true,
     "descriptors": [
-      "mineral / oxidised iron / cold clay",
-      "moderate",
-      "lingering",
-      "neutral-slightly pleasant"
+      "sulphurous / struck match / onsen egg",
+      "pungent, oppressive",
+      "fleeting",
+      "aversive"
     ],
-    "earth_memory": "A K-dwarf's amber light over a cool oxidised plain: iron-rich clay, a mineral smell that stays low and even.",
+    "earth_memory": "Downwind of a hot spring: sulphur vapour hits your face and you hold your breath before you decide to.",
     "earth_memory_zh_tw": "",
     "sensory_anchors": [
-      "Damp red clay after rain",
-      "Cold iron railings in autumn",
-      "A quarry at dusk, dust settling",
-      "Old terracotta kept in shade"
+      "White steam at Beitou Thermal Valley — the instant the airway tightens",
+      "The half-second after a match is struck",
+      "Heat rising off summer asphalt: hot, dry, nowhere to step back to",
+      "Odourant added to leaking gas — the body reacts before the mind names it"
     ],
-    "recommended_scent": "Wet soil",
-    "display_color": "#A0522D"
+    "recommended_scent": "Rotten egg",
+    "display_color": "#C1440E"
   },
   "odour_vector": {
-    "volatility": 0.3649,
-    "chemistry": 0.3304,
-    "intensity": 0.2426,
-    "valence": 0.3664,
-    "persistence": 0.1917
+    "volatility": 0.6335,
+    "chemistry": 0.2875,
+    "intensity": 0.2203,
+    "valence": 0.3769,
+    "persistence": 0.1785
   },
   "planet_vector": {
-    "volatility": 0.144,
-    "chemistry": 0.539,
-    "intensity": 0.173,
-    "valence": 0.609,
-    "persistence": 0.475
+    "volatility": 0.756,
+    "chemistry": 0.265,
+    "intensity": 0.66,
+    "valence": 0.087,
+    "persistence": 0.353
   },
   "scores": [
     {
       "planet_id": "gj887b",
       "display_name": "GJ 887 b",
-      "p": 0.1681
+      "p": 0.3278
     },
     {
       "planet_id": "hd20794d",
       "display_name": "HD 20794 d",
-      "p": 0.1189
+      "p": 0.1675
     },
     {
       "planet_id": "kepler22b",
       "display_name": "Kepler-22 b",
-      "p": 0.0314
+      "p": 0.0291
     },
     {
       "planet_id": "kepler442b",
       "display_name": "Kepler-442 b",
-      "p": 0.337
+      "p": 0.22
     },
     {
       "planet_id": "taucetf",
       "display_name": "tau Cet f",
-      "p": 0.0692
+      "p": 0.0478
     },
     {
       "planet_id": "toi715b",
       "display_name": "TOI-715 b",
-      "p": 0.2754
+      "p": 0.2078
     }
   ],
   "dialogue": "",
@@ -133,8 +133,8 @@
     "drawing": "drawings/LSL-0066.png"
   },
   "source": {
-    "revision": "437b9cbc1ccd8d8e965be7ac958f8c59df136dbda4c22b0927fa098214bcb07b",
-    "generation_key": "d9b2aa6e85a7c989d3a0ce30dadaa35efb55b8a8c66178a46e062d90c8971df5",
-    "image_sha256": "d079c4aeb7388d54bba201b0d8bb5c869b8852f24d41280b49be9d2de203b853"
+    "revision": "2b4d7d74730a31311dcaeabf7e2c4499062f8084bc583f80f005142adeed13b7",
+    "generation_key": "7897fa8aef354d7186cb01786c02bcd255a8e6d2104cde3db6d540bf37fd9e59",
+    "image_sha256": "36c772eaaacaf10c2fbd49fc612f83689acbfc4f4623d6484362da5d61e2c9e2"
   }
 }
