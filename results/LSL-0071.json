@@ -1,74 +1,74 @@
 {
   "card_id": "LSL-0071",
-  "created_at": "2026-11-25T12:53:16.775Z",
+  "created_at": "2026-11-24T17:07:56.043Z",
   "planet": {
-    "id": "kepler22b",
-    "display_name": "Kepler-22 b",
-    "star_class": "G-type",
-    "teq_k": 262,
-    "mass_earth": 6.36,
+    "id": "kepler442b",
+    "display_name": "Kepler-442 b",
+    "star_class": "K5V",
+    "teq_k": 233,
+    "mass_earth": 2.36,
     "tidally_locked": false,
     "descriptors": [
-      "cool mineral rain / wet stone / sea air",
-      "moderate, clear",
+      "mineral / oxidised iron / cold clay",
+      "moderate",
       "lingering",
-      "neutral-pleasant with seasonal tension"
+      "neutral-slightly pleasant"
     ],
-    "earth_memory": "A cold bright coast after rain: clean mineral air, low cloud, and a heavy tide that seems to remember every season at once.",
+    "earth_memory": "A K-dwarf's amber light over a cool oxidised plain: iron-rich clay, a mineral smell that stays low and even.",
     "earth_memory_zh_tw": "",
     "sensory_anchors": [
-      "Wet stone on a temperate shoreline under white daylight",
-      "Mist lifting from a cold bay before the wind changes",
-      "Mineral rain smell on concrete and basalt",
-      "A heavy tide pool smell, clean but persistent"
+      "Damp red clay after rain",
+      "Cold iron railings in autumn",
+      "A quarry at dusk, dust settling",
+      "Old terracotta kept in shade"
     ],
-    "recommended_scent": "Rain / Ocean",
-    "display_color": "#7FA6B2"
+    "recommended_scent": "Wet soil",
+    "display_color": "#A0522D"
   },
   "odour_vector": {
-    "volatility": 0.8202,
-    "chemistry": 0.8328,
-    "intensity": 0.5918,
-    "valence": 0.887,
-    "persistence": 0.8913
+    "volatility": 0.6643,
+    "chemistry": 0.5547,
+    "intensity": 0.1725,
+    "valence": 0.3941,
+    "persistence": 0.6676
   },
   "planet_vector": {
-    "volatility": 0.255,
-    "chemistry": 0.998,
-    "intensity": 0.516,
-    "valence": 0.777,
-    "persistence": 0.873
+    "volatility": 0.144,
+    "chemistry": 0.539,
+    "intensity": 0.173,
+    "valence": 0.609,
+    "persistence": 0.475
   },
   "scores": [
     {
       "planet_id": "gj887b",
       "display_name": "GJ 887 b",
-      "p": 0.0557
+      "p": 0.1573
     },
     {
       "planet_id": "hd20794d",
       "display_name": "HD 20794 d",
-      "p": 0.2841
+      "p": 0.2204
     },
     {
       "planet_id": "kepler22b",
       "display_name": "Kepler-22 b",
-      "p": 0.4441
+      "p": 0.1073
     },
     {
       "planet_id": "kepler442b",
       "display_name": "Kepler-442 b",
-      "p": 0.0969
+      "p": 0.2626
     },
     {
       "planet_id": "taucetf",
       "display_name": "tau Cet f",
-      "p": 0.0971
+      "p": 0.1246
     },
     {
       "planet_id": "toi715b",
       "display_name": "TOI-715 b",
-      "p": 0.0219
+      "p": 0.1278
     }
   ],
   "dialogue": "",
@@ -76,54 +76,54 @@
   "tui": {
     "part1": {
       "sample_id": "LSL-0071",
-      "timestamp": "2026-12-06T11:40:12.383302Z",
-      "input": "SMOKING",
+      "timestamp": "2026-12-06T11:49:43.828622Z",
+      "input": "NOT SURE",
       "count": 2.0,
-      "last_time": 12.53,
+      "last_time": 50.143002,
       "total_actions": 2.0,
       "changes": 1.0,
       "unique_choices": 2.0,
       "target_tags": "1|3",
-      "selected_tags": "4"
+      "selected_tags": "6"
     },
     "part2": {
       "sample_id": "LSL-0071",
-      "timestamp": "2026-12-06T11:40:31.620807Z",
-      "session_time": 11.227,
-      "water": 14.565004,
-      "soil": 99.706741,
-      "forest": 99.608994,
-      "flower": 44.281525,
+      "timestamp": "2026-12-06T11:50:17.240574Z",
+      "session_time": 15.782,
+      "water": 60.899319,
+      "soil": 0.0,
+      "forest": 34.995113,
+      "flower": 7.038123,
       "fire": 0.0,
       "mineral": 99.608994,
-      "overall": 59.62854,
-      "slider_actions": 8.0,
-      "value_changes": 203.0,
-      "direction_changes": 0.0,
-      "total_travel": 656.403015,
-      "stabilisation_time": 0.896
+      "overall": 33.756924,
+      "slider_actions": 10.0,
+      "value_changes": 147.0,
+      "direction_changes": 7.0,
+      "total_travel": 290.81134,
+      "stabilisation_time": 2.064
     },
     "part3": {
       "sample_id": "LSL-0071",
-      "timestamp": "2026-12-06T11:40:45.982177Z",
-      "session_time": 11.66,
+      "timestamp": "2026-12-06T11:51:03.843211Z",
+      "session_time": 19.356001,
       "grid_cols": 50.0,
       "grid_rows": 50.0,
-      "total_strokes": 9.0,
-      "total_points": 561.0,
-      "unique_cells": 1705.0,
-      "coverage_ratio": 0.682,
-      "total_density": 169409.625,
-      "mean_density": 99.360481,
+      "total_strokes": 21.0,
+      "total_points": 738.0,
+      "unique_cells": 683.0,
+      "coverage_ratio": 0.2732,
+      "total_density": 57535.152344,
+      "mean_density": 84.238876,
       "max_density": 255.0,
-      "revisit_count": 545.0,
-      "dwell_time": 1.084,
-      "path_length": 360.700653,
-      "direction_changes": 65.0,
-      "centroid_x": 0.488286,
-      "centroid_y": 0.35009,
-      "bounding_width": 1.0,
-      "bounding_height": 1.0,
+      "revisit_count": 720.0,
+      "dwell_time": 2.045,
+      "path_length": 147.549774,
+      "direction_changes": 29.0,
+      "centroid_x": 0.646499,
+      "centroid_y": 0.515543,
+      "bounding_width": 0.82,
+      "bounding_height": 0.94,
       "erase_actions": 0.0,
       "reset_count": 0.0
     }
@@ -133,8 +133,8 @@
     "drawing": "drawings/LSL-0071.png"
   },
   "source": {
-    "revision": "a7f57f0f99ff050388f85757b90480b6cb94fbd6f27caecf6b0af35a58c6781a",
-    "generation_key": "87ddd96f42b5ec12e077a28baa3a30bdbd20feebd1564247ad3f5f069389e93f",
-    "image_sha256": "9d6106a169048d50f3be1aa034f3f380150a6d19fff5499175b435712f327074"
+    "revision": "33ac23c208ef3a37fbfc34b20f76655a14dc413269662b0a1ffc17d2139a7bb2",
+    "generation_key": "70b2d05f0b00e1ab36fbb45b0723a1bb2831c718e86c5e5e12bfb6e58981f82d",
+    "image_sha256": "2113bbe1324a29959d87f942dded4c7c1f3a46822a6edc1108a082a65dc0aa34"
   }
 }
