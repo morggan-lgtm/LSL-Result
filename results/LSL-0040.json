@@ -1,74 +1,74 @@
 {
   "card_id": "LSL-0040",
-  "created_at": "2026-11-24T16:37:53.543Z",
+  "created_at": "2026-11-25T12:02:55.871Z",
   "planet": {
-    "id": "kepler442b",
-    "display_name": "Kepler-442 b",
-    "star_class": "K5V",
-    "teq_k": 233,
-    "mass_earth": 2.36,
-    "tidally_locked": false,
+    "id": "toi715b",
+    "display_name": "TOI-715 b",
+    "star_class": "M4V",
+    "teq_k": 234,
+    "mass_earth": 3.02,
+    "tidally_locked": true,
     "descriptors": [
-      "mineral / oxidised iron / cold clay",
-      "moderate",
-      "lingering",
-      "neutral-slightly pleasant"
+      "sulphurous / struck match / onsen egg",
+      "faint, near-odourless",
+      "fleeting",
+      "aversive"
     ],
-    "earth_memory": "A K-dwarf's amber light over a cool oxidised plain: iron-rich clay, a mineral smell that stays low and even.",
+    "earth_memory": "A frozen hot spring: the sulphur is still there, locked under the cold, and it only seeps out if you lean in.",
     "earth_memory_zh_tw": "",
     "sensory_anchors": [
-      "Damp red clay after rain",
-      "Cold iron railings in autumn",
-      "A quarry at dusk, dust settling",
-      "Old terracotta kept in shade"
+      "A cold onsen egg the moment the shell breaks",
+      "An unventilated basement — damp concrete and rust",
+      "Winter breath that hangs in front of you instead of dispersing",
+      "The stillness after snow stops, when every smell has been drawn out of the air"
     ],
-    "recommended_scent": "Wet soil",
-    "display_color": "#A0522D"
+    "recommended_scent": "",
+    "display_color": "#B0304A"
   },
   "odour_vector": {
-    "volatility": 0.0346,
-    "chemistry": 0.3847,
-    "intensity": 0.3554,
-    "valence": 0.3002,
-    "persistence": 0.1682
+    "volatility": 0.2121,
+    "chemistry": 0.3842,
+    "intensity": 0.5011,
+    "valence": 0.2433,
+    "persistence": 0.1262
   },
   "planet_vector": {
-    "volatility": 0.144,
-    "chemistry": 0.539,
-    "intensity": 0.173,
-    "valence": 0.609,
-    "persistence": 0.475
+    "volatility": 0.145,
+    "chemistry": 0.029,
+    "intensity": 0.212,
+    "valence": 0.202,
+    "persistence": 0.539
   },
   "scores": [
     {
       "planet_id": "gj887b",
       "display_name": "GJ 887 b",
-      "p": 0.0975
+      "p": 0.2378
     },
     {
       "planet_id": "hd20794d",
       "display_name": "HD 20794 d",
-      "p": 0.0843
+      "p": 0.1423
     },
     {
       "planet_id": "kepler22b",
       "display_name": "Kepler-22 b",
-      "p": 0.0369
+      "p": 0.0372
     },
     {
       "planet_id": "kepler442b",
       "display_name": "Kepler-442 b",
-      "p": 0.3686
+      "p": 0.253
     },
     {
       "planet_id": "taucetf",
       "display_name": "tau Cet f",
-      "p": 0.1049
+      "p": 0.0724
     },
     {
       "planet_id": "toi715b",
       "display_name": "TOI-715 b",
-      "p": 0.3078
+      "p": 0.2573
     }
   ],
   "dialogue": "",
@@ -133,8 +133,8 @@
     "drawing": "drawings/LSL-0040.png"
   },
   "source": {
-    "revision": "1bd8f5d910c5c57044486884329806e7f69bdc7509fbedadc69a3460cbe6f94f",
-    "generation_key": "0bd92c2041a36bd21226c4684bf81b60b5ef8d28a3bb7f8bc7b94d566b14f806",
-    "image_sha256": "4def87f1328192fffddeaada9a9ad5b68853f0d4d59b5dd62ed90f58f338cc06"
+    "revision": "f7fc0510695a807e295994f8335c8c710dee17a2f92491a872dd41a4eb2eeaf3",
+    "generation_key": "9d461276b01c1e5d3340fef27d8d0d30f3ac6df2c7ed3ef77886fb46a51fc06f",
+    "image_sha256": "7f40734b0f852f3c1d75792be1f06a3c54615afea1faa730bea02ea743346550"
   }
 }

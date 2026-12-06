@@ -1,74 +1,74 @@
 {
   "card_id": "LSL-0039",
-  "created_at": "2026-11-24T16:20:37.330Z",
+  "created_at": "2026-11-25T13:53:23.203Z",
   "planet": {
-    "id": "kepler442b",
-    "display_name": "Kepler-442 b",
-    "star_class": "K5V",
-    "teq_k": 233,
-    "mass_earth": 2.36,
+    "id": "kepler22b",
+    "display_name": "Kepler-22 b",
+    "star_class": "G-type",
+    "teq_k": 262,
+    "mass_earth": 6.36,
     "tidally_locked": false,
     "descriptors": [
-      "mineral / oxidised iron / cold clay",
-      "moderate",
+      "cool mineral rain / wet stone / sea air",
+      "moderate, clear",
       "lingering",
-      "neutral-slightly pleasant"
+      "neutral-pleasant with seasonal tension"
     ],
-    "earth_memory": "A K-dwarf's amber light over a cool oxidised plain: iron-rich clay, a mineral smell that stays low and even.",
+    "earth_memory": "A cold bright coast after rain: clean mineral air, low cloud, and a heavy tide that seems to remember every season at once.",
     "earth_memory_zh_tw": "",
     "sensory_anchors": [
-      "Damp red clay after rain",
-      "Cold iron railings in autumn",
-      "A quarry at dusk, dust settling",
-      "Old terracotta kept in shade"
+      "Wet stone on a temperate shoreline under white daylight",
+      "Mist lifting from a cold bay before the wind changes",
+      "Mineral rain smell on concrete and basalt",
+      "A heavy tide pool smell, clean but persistent"
     ],
-    "recommended_scent": "Wet soil",
-    "display_color": "#A0522D"
+    "recommended_scent": "Rain / Ocean",
+    "display_color": "#7FA6B2"
   },
   "odour_vector": {
-    "volatility": 0.0468,
-    "chemistry": 0.5656,
-    "intensity": 0.3115,
-    "valence": 0.5725,
-    "persistence": 0.4832
+    "volatility": 0.3669,
+    "chemistry": 0.7244,
+    "intensity": 0.4193,
+    "valence": 0.8129,
+    "persistence": 0.7558
   },
   "planet_vector": {
-    "volatility": 0.144,
-    "chemistry": 0.539,
-    "intensity": 0.173,
-    "valence": 0.609,
-    "persistence": 0.475
+    "volatility": 0.255,
+    "chemistry": 0.998,
+    "intensity": 0.516,
+    "valence": 0.777,
+    "persistence": 0.873
   },
   "scores": [
     {
       "planet_id": "gj887b",
       "display_name": "GJ 887 b",
-      "p": 0.0222
+      "p": 0.0238
     },
     {
       "planet_id": "hd20794d",
       "display_name": "HD 20794 d",
-      "p": 0.0545
+      "p": 0.1204
     },
     {
       "planet_id": "kepler22b",
       "display_name": "Kepler-22 b",
-      "p": 0.0741
+      "p": 0.4216
     },
     {
       "planet_id": "kepler442b",
       "display_name": "Kepler-442 b",
-      "p": 0.5636
+      "p": 0.2047
     },
     {
       "planet_id": "taucetf",
       "display_name": "tau Cet f",
-      "p": 0.2074
+      "p": 0.1999
     },
     {
       "planet_id": "toi715b",
       "display_name": "TOI-715 b",
-      "p": 0.0782
+      "p": 0.0296
     }
   ],
   "dialogue": "",
@@ -133,8 +133,8 @@
     "drawing": "drawings/LSL-0039.png"
   },
   "source": {
-    "revision": "4c491c4dbfff9b66d3d245399f03503adadf3657c79444a64f35bd7fd6edcf27",
-    "generation_key": "cc2da0452c66a2996e77e52591626de3efa1eeb4359c09a53ae3118c6645903e",
-    "image_sha256": "e37c0ed01eb91b588f574408a6dac88c83fac3541f1e6bb144be924e4c224b3f"
+    "revision": "21749dfc9ab4747bfd87182c9386b3fa0b6af6ed7ac65151dbb4206589fc03b6",
+    "generation_key": "278ccf85e86fe0859e81e8d95ba1dbf3cb665b9c68c214478a9085a9289ee1af",
+    "image_sha256": "a8b30bb8138e9a358c82eba9887fd5773b5f56d4e63820c9496fc63a01466947"
   }
 }

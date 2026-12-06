@@ -1,74 +1,74 @@
 {
   "card_id": "LSL-0049",
-  "created_at": "2026-11-24T16:59:40.338Z",
+  "created_at": "2026-11-24T15:24:12.135Z",
   "planet": {
-    "id": "kepler442b",
-    "display_name": "Kepler-442 b",
-    "star_class": "K5V",
-    "teq_k": 233,
-    "mass_earth": 2.36,
+    "id": "hd20794d",
+    "display_name": "HD 20794 d",
+    "star_class": "G8V",
+    "teq_k": 388,
+    "mass_earth": 2.98,
     "tidally_locked": false,
     "descriptors": [
-      "mineral / oxidised iron / cold clay",
-      "moderate",
-      "lingering",
-      "neutral-slightly pleasant"
+      "cold air / ozone / metal",
+      "moderate, legible",
+      "fleeting",
+      "neutral"
     ],
-    "earth_memory": "A K-dwarf's amber light over a cool oxidised plain: iron-rich clay, a mineral smell that stays low and even.",
+    "earth_memory": "Ten minutes before a storm: ozone with a metal edge, and the certainty that something is arriving.",
     "earth_memory_zh_tw": "",
     "sensory_anchors": [
-      "Damp red clay after rain",
-      "Cold iron railings in autumn",
-      "A quarry at dusk, dust settling",
-      "Old terracotta kept in shade"
+      "Ozone in the nose before a dry seasonal front",
+      "The gust a train pushes onto the platform before it arrives",
+      "Tasting a cold iron railing in winter",
+      "The few days between seasons when the body has not caught up"
     ],
-    "recommended_scent": "Wet soil",
-    "display_color": "#A0522D"
+    "recommended_scent": "Ozonic accord",
+    "display_color": "#8B7D6B"
   },
   "odour_vector": {
-    "volatility": 0.3714,
-    "chemistry": 0.5234,
-    "intensity": 0.2791,
-    "valence": 0.3821,
-    "persistence": 0.2182
+    "volatility": 0.6575,
+    "chemistry": 0.6647,
+    "intensity": 0.3206,
+    "valence": 0.4368,
+    "persistence": 0.2426
   },
   "planet_vector": {
-    "volatility": 0.144,
-    "chemistry": 0.539,
-    "intensity": 0.173,
-    "valence": 0.609,
-    "persistence": 0.475
+    "volatility": 0.651,
+    "chemistry": 0.923,
+    "intensity": 0.539,
+    "valence": 0.512,
+    "persistence": 0.315
   },
   "scores": [
     {
       "planet_id": "gj887b",
       "display_name": "GJ 887 b",
-      "p": 0.133
+      "p": 0.1544
     },
     {
       "planet_id": "hd20794d",
       "display_name": "HD 20794 d",
-      "p": 0.2034
+      "p": 0.4992
     },
     {
       "planet_id": "kepler22b",
       "display_name": "Kepler-22 b",
-      "p": 0.0478
+      "p": 0.0545
     },
     {
       "planet_id": "kepler442b",
       "display_name": "Kepler-442 b",
-      "p": 0.3718
+      "p": 0.172
     },
     {
       "planet_id": "taucetf",
       "display_name": "tau Cet f",
-      "p": 0.0988
+      "p": 0.0651
     },
     {
       "planet_id": "toi715b",
       "display_name": "TOI-715 b",
-      "p": 0.1452
+      "p": 0.0548
     }
   ],
   "dialogue": "",
@@ -133,8 +133,8 @@
     "drawing": "drawings/LSL-0049.png"
   },
   "source": {
-    "revision": "cdd0f8527ff1c85ab16f06c8210fb201c2d2a5aa93a4d587ea0e9cc3c72f7735",
-    "generation_key": "6d3be66f074571e0f6973e522aabb030e7c821848b8a264a3353b39da1783e23",
-    "image_sha256": "d079c4aeb7388d54bba201b0d8bb5c869b8852f24d41280b49be9d2de203b853"
+    "revision": "a351f8e5a2e288c799a5bb0abe99c5ec2bb26cbb33113f5c983f18484d6382f5",
+    "generation_key": "811252f7dc783bddbd0fce20a53be41810b788ce460d428dbf239017af907df4",
+    "image_sha256": "dcead0f0f02434d10b8801c199077c3e3e006e424182aa12c2e69ff0e91efcdc"
   }
 }
