@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LSL M6 | Training Field Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="masthead">
+      <div class="brand-lockup">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <p>LSL / M6 TRAINING OBSERVATORY</p>
+          <h1>Participant Molecular Field</h1>
+        </div>
+      </div>
+      <div class="header-actions">
+        <label class="data-source"><span>DATA</span><select id="dataSource" aria-label="Participant data source"><option value="archive" disabled>PREVIOUS RECORDS (LOCAL ONLY)</option><option value="live" selected>PUBLISHED LIVE RESULTS</option></select></label>
+        <button id="recordsButton" class="text-button" type="button">ALL RECORDS</button>
+        <label class="participant-search">
+          <span>VISITOR ID</span>
+          <input id="participantInput" autocomplete="off" placeholder="P1-0100">
+        </label>
+        <span id="systemStatus" class="system-status">CONNECTING</span>
+      </div>
+    </header>
+
+    <div id="pipelineStatus" class="pipeline-status" role="status" hidden></div>
+    <section class="dashboard" aria-label="Participant training dashboard">
+      <aside id="participantRail" class="rail participant-rail"></aside>
+
+      <section class="cosmos-stage">
+        <div class="surface-backdrop" aria-hidden="true"></div>
+        <div class="stage-label">
+          <span>ACT I / 3D TRAINING FIELD</span>
+          <b id="fieldCount">000 BODIES</b>
+        </div>
+        <canvas id="cosmos" aria-label="Interactive 3D participant molecular field"></canvas>
+        <div class="stage-center" aria-hidden="true">
+          <span id="selectedGlyph">A?</span>
+          <strong id="selectedParticipant">LOADING</strong>
+          <small>ACTIVE TRAINING BODY</small>
+        </div>
+        <div class="industrial-readout" aria-hidden="true">
+          <span>ELLIPSE FIELD / 6 PLANETS</span>
+          <span>PARTICIPANT SATELLITES / LIVE</span>
+          <span>XYZ HOVER READOUT / ACTIVE</span>
+        </div>
+        <div class="stage-help">DRAG TO ROTATE FIELD / CLICK A BODY TO READ</div>
+      </section>
+
+      <aside class="rail agent-rail">
+        <section class="rail-section score-section">
+          <div class="section-title"><span>PLANET SIGNAL</span><b id="winnerSignal">--</b></div>
+          <div id="agentScores" class="agent-scores"></div>
+        </section>
+
+        <section class="rail-section dialogue-section">
+          <div class="section-title"><span>ORACLE ARCHIVE</span><b id="oracleAgent">AGENT --</b></div>
+          <div id="chatLog" class="chat-log" aria-live="polite"></div>
+          <form id="chatForm" class="chat-form" hidden>
+            <input id="chatInput" placeholder="Ask this planet agent..." autocomplete="off">
+            <button type="submit" aria-label="Send message" title="Send message">&gt;</button>
+          </form>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <div id="trainingComplete" class="training-complete" aria-live="polite"></div>
+  <div id="overlayRoot"></div>
+  <script src="app.js"></script>
+</body>
+</html>

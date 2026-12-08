@@ -42,3 +42,15 @@ The script never stores a GitHub token. If `git push` is not yet authenticated o
 ## Privacy
 
 Card IDs are sequential and result URLs are guessable. The published files contain no personally identifying information, but anyone who knows a card ID can view that card's result.
+
+## M6 desktop dashboard
+
+Open [the M6 dashboard](https://morggan-lgtm.github.io/LSL-Result/dashboard/) in a desktop browser. It shows the completed live TUI records published from the exhibition computer. The page checks the latest GitHub raw payload every 10 seconds, with the Pages copy as a fallback. Publication depends on this computer and the results watcher remaining online; GitHub delivery can add delay. In-progress local diagnostics and interactive oracle chat remain on the local M6 screen.
+
+The existing `scripts/publish_results.py` watcher now also builds `dashboard/payload.json` and six small planet images. Start it on the exhibition computer with:
+
+```sh
+python3 scripts/publish_results.py --source-root /Users/sssss/Documents/1/AI-Agent --watch --push
+```
+
+The dashboard payload contains completed participant IDs and their TUI measurements, classifications, and poster links. It removes absolute local file paths. Because this repository and Pages site are public, this information is public too.
