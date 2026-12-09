@@ -91,9 +91,10 @@ function skinFor(id) {
 
 function normalizeParticipant(value) {
   const raw = String(value || "").trim().toUpperCase();
-  if (/^S-\d+$/.test(raw)) return raw;
+  if (/^(?:LSL|P1)-\d+$/.test(raw) || /^S-\d+$/.test(raw)) return raw;
   const digits = raw.match(/\d+/g)?.at(-1);
-  return digits ? `P1-${digits.padStart(4, "0")}` : raw;
+  const prefix = state.source === "live" ? "LSL" : "P1";
+  return digits ? `${prefix}-${digits.padStart(4, "0")}` : raw;
 }
 
 function valueOf(value) {
