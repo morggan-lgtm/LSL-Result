@@ -1061,6 +1061,13 @@ function startCosmos() {
     const movement = Math.hypot(point.x - state.pointer.downX, point.y - state.pointer.downY);
     state.dragging = false;
     if (movement < 12 * ratio) {
+      const nearestPlanet = state.planetBodies.reduce((best, body) => {
+        const distance = Math.hypot(point.x - body.screenX, point.y - body.screenY);
+        const hitRadius = Math.max(22 * ratio, 18 * ratio * num(body.projectedScale, 1) * 1.4);
+        return Number.isFinite(distance) && distance <= hitRadius && (!best || distance < best.distance)
+          ? { body, distance } : best;
+      }, null);
+      if (nearestPlanet) { openWorld(nearestPlanet.body.id); return; }
       const nearest = state.particles.reduce((best, particle) => {
         const distance = Math.hypot(point.x - particle.screenX, point.y - particle.screenY);
         return distance < best.distance ? { particle, distance } : best;
