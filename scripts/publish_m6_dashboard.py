@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import shutil
 import subprocess
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
@@ -40,7 +41,11 @@ def _clean(value):
 
 def build_dashboard(source_root: Path, repo: Path) -> bool:
     module = source_root / 'LSL-M6/interface/serve_interface_node.js'
-    result = subprocess.run(['node', '-e',
+    node = shutil.which('node') or next((str(path) for path in
+        (Path('/usr/local/bin/node'), Path('/opt/homebrew/bin/node')) if path.is_file()), None)
+    if node is None:
+        raise RuntimeError('Node.js is required to build the public M6 dashboard')
+    result = subprocess.run([node, '-e',
         "const m=require(process.argv[1]); process.stdout.write(JSON.stringify(m.buildPayload('live')));",
         str(module)], capture_output=True, text=True, check=True)
     data = _clean(json.loads(result.stdout))
