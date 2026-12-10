@@ -1,74 +1,74 @@
 {
   "card_id": "LSL-0071",
-  "created_at": "2026-11-24T15:03:41.023Z",
+  "created_at": "2026-11-24T14:09:18.250Z",
   "planet": {
-    "id": "hd20794d",
-    "display_name": "HD 20794 d",
-    "star_class": "G8V",
-    "teq_k": 388,
-    "mass_earth": 2.98,
-    "tidally_locked": false,
+    "id": "gj887b",
+    "display_name": "GJ 887 b",
+    "star_class": "M2V",
+    "teq_k": 426,
+    "mass_earth": 3.9,
+    "tidally_locked": true,
     "descriptors": [
-      "cold air / ozone / metal",
-      "moderate, legible",
+      "sulphurous / struck match / onsen egg",
+      "pungent, oppressive",
       "fleeting",
-      "neutral"
+      "aversive"
     ],
-    "earth_memory": "Ten minutes before a storm: ozone with a metal edge, and the certainty that something is arriving.",
+    "earth_memory": "Downwind of a hot spring: sulphur vapour hits your face and you hold your breath before you decide to.",
     "earth_memory_zh_tw": "",
     "sensory_anchors": [
-      "Ozone in the nose before a dry seasonal front",
-      "The gust a train pushes onto the platform before it arrives",
-      "Tasting a cold iron railing in winter",
-      "The few days between seasons when the body has not caught up"
+      "White steam at Beitou Thermal Valley — the instant the airway tightens",
+      "The half-second after a match is struck",
+      "Heat rising off summer asphalt: hot, dry, nowhere to step back to",
+      "Odourant added to leaking gas — the body reacts before the mind names it"
     ],
-    "recommended_scent": "Ozonic accord",
-    "display_color": "#8B7D6B"
+    "recommended_scent": "Rotten egg",
+    "display_color": "#C1440E"
   },
   "odour_vector": {
-    "volatility": 0.9546,
-    "chemistry": 0.4622,
-    "intensity": 0.7737,
-    "valence": 0.6746,
-    "persistence": 0.8737
+    "volatility": 0.8825,
+    "chemistry": 0.0802,
+    "intensity": 0.6592,
+    "valence": 0.0721,
+    "persistence": 0.855
   },
   "planet_vector": {
-    "volatility": 0.651,
-    "chemistry": 0.923,
-    "intensity": 0.539,
-    "valence": 0.512,
-    "persistence": 0.315
+    "volatility": 0.756,
+    "chemistry": 0.265,
+    "intensity": 0.66,
+    "valence": 0.087,
+    "persistence": 0.353
   },
   "scores": [
     {
       "planet_id": "gj887b",
       "display_name": "GJ 887 b",
-      "p": 0.2822
+      "p": 0.6792
     },
     {
       "planet_id": "hd20794d",
       "display_name": "HD 20794 d",
-      "p": 0.2886
+      "p": 0.0683
     },
     {
       "planet_id": "kepler22b",
       "display_name": "Kepler-22 b",
-      "p": 0.2028
+      "p": 0.0307
     },
     {
       "planet_id": "kepler442b",
       "display_name": "Kepler-442 b",
-      "p": 0.1045
+      "p": 0.0517
     },
     {
       "planet_id": "taucetf",
       "display_name": "tau Cet f",
-      "p": 0.0604
+      "p": 0.021
     },
     {
       "planet_id": "toi715b",
       "display_name": "TOI-715 b",
-      "p": 0.0614
+      "p": 0.149
     }
   ],
   "dialogue": "",
@@ -76,56 +76,56 @@
   "tui": {
     "part1": {
       "sample_id": "LSL-0071",
-      "timestamp": "2026-12-10T13:39:42.575296Z",
-      "input": "SMOKING",
-      "count": 6.0,
-      "last_time": 12.793,
-      "total_actions": 6.0,
-      "changes": 3.0,
-      "unique_choices": 3.0,
+      "timestamp": "2026-12-10T13:59:43.854267Z",
+      "input": "THUNDERSTORM",
+      "count": 2.0,
+      "last_time": 8.808,
+      "total_actions": 2.0,
+      "changes": 1.0,
+      "unique_choices": 2.0,
       "target_tags": "1|3",
-      "selected_tags": "4"
+      "selected_tags": "3"
     },
     "part2": {
       "sample_id": "LSL-0071",
-      "timestamp": "2026-12-10T13:39:53.453231Z",
-      "session_time": 9.462,
-      "water": 99.804497,
-      "soil": 0.58651,
-      "forest": 23.753666,
-      "flower": 76.148582,
-      "fire": 47.40958,
-      "mineral": 28.543499,
-      "overall": 46.04105,
-      "slider_actions": 8.0,
-      "value_changes": 162.0,
-      "direction_changes": 4.0,
-      "total_travel": 387.096832,
-      "stabilisation_time": 1.463
+      "timestamp": "2026-12-10T13:59:52.584034Z",
+      "session_time": 7.125,
+      "water": 27.37048,
+      "soil": 5.571847,
+      "forest": 15.444771,
+      "flower": 0.0,
+      "fire": 8.699903,
+      "mineral": 10.654937,
+      "overall": 11.290322,
+      "slider_actions": 14.0,
+      "value_changes": 126.0,
+      "direction_changes": 1.0,
+      "total_travel": 392.571014,
+      "stabilisation_time": 0.681
     },
     "part3": {
       "sample_id": "LSL-0071",
-      "timestamp": "2026-12-10T13:40:32.172702Z",
-      "session_time": 30.889999,
+      "timestamp": "2026-12-10T14:00:03.290695Z",
+      "session_time": 9.284,
       "grid_cols": 50.0,
       "grid_rows": 50.0,
-      "total_strokes": 31.0,
-      "total_points": 1968.0,
-      "unique_cells": 776.0,
-      "coverage_ratio": 0.3104,
-      "total_density": 52304.863281,
-      "mean_density": 67.403175,
+      "total_strokes": 12.0,
+      "total_points": 531.0,
+      "unique_cells": 473.0,
+      "coverage_ratio": 0.1892,
+      "total_density": 21048.007813,
+      "mean_density": 44.498959,
       "max_density": 255.0,
-      "revisit_count": 1871.0,
-      "dwell_time": 8.961001,
-      "path_length": 1089.12854,
-      "direction_changes": 412.0,
-      "centroid_x": 0.482921,
-      "centroid_y": 0.428794,
-      "bounding_width": 0.9,
-      "bounding_height": 0.96,
+      "revisit_count": 477.0,
+      "dwell_time": 3.167,
+      "path_length": 311.330383,
+      "direction_changes": 134.0,
+      "centroid_x": 0.416148,
+      "centroid_y": 0.271873,
+      "bounding_width": 0.98,
+      "bounding_height": 0.54,
       "erase_actions": 0.0,
-      "reset_count": 1.0
+      "reset_count": 0.0
     }
   },
   "assets": {
@@ -133,8 +133,8 @@
     "drawing": "drawings/LSL-0071.png"
   },
   "source": {
-    "revision": "706d9f6264901e1c64fee0ec840fd38a1615493140e97aca8282bae603a62090",
-    "generation_key": "53274a2aa14f3e510b6ce2a79bffa45ba8eed6a4beb7cc7293073973029de6d5",
-    "image_sha256": "42205393d67ac8c0da71d8f6528a11836c6e28c538ca4bbca4ab61093f3e575c"
+    "revision": "9ab5e4c29495c4b7d8748aaf374d29856e5fce2f4121f36d7fc6865cf7aa265b",
+    "generation_key": "8b6b71d45ac7dc050459ab5fe8bb7386937ef9ac8ab51a7d0fd65904af1a64d3",
+    "image_sha256": "06adf0e2d5446677c8a2fee94a704d6bc7f81abb0966fd5a788332177318fc5e"
   }
 }
