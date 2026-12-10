@@ -741,6 +741,7 @@ function bindEvents() {
   });
   $("#participantInput").addEventListener("blur", commitParticipantInput);
   $("#recordsButton").addEventListener("click", openRecords);
+  $("#planetsButton").addEventListener("click", openPlanetLibrary);
   $("#dataSource").addEventListener("change", async event => {
     if (refreshInProgress) { event.target.value=state.source; return; }
     refreshInProgress=true;
@@ -853,6 +854,28 @@ function openRecords() {
   });
 }
 
+function openPlanetLibrary() {
+  mountOverlay(`${overlayToolbar('M6 / PLANETARY ARCHIVE', 'Explore all six planets')}
+    <div class="planet-library-intro">Six planet profiles from the published M6 dataset. Physical values retain their source labels; landscapes and scent descriptions are artistic interpretations.</div>
+    <div class="planet-library">${PLANET_IDS.map(id => {
+      const planet = planetById(id);
+      const hard = planet.hard_data || {};
+      const motion = planet.motion_profile || {};
+      const image = planet.surface_url || planet.material_url || '';
+      const summary = planet.persona?.temperament || planet.earth_memory?.one_line || '';
+      return `<button class="planet-library-card" type="button" data-planet="${esc(id)}" style="--planet:${skinFor(id).color}">
+        <div class="planet-library-image">${image ? `<img src="${esc(image)}" alt="${esc(planet.display_name)} landscape">` : ''}</div>
+        <div class="planet-library-copy"><span>${esc(agentName(id))} / ${esc(skinFor(id).label)}</span><h3>${esc(planet.display_name || id)}</h3>
+          <p>${esc(String(summary).slice(0, 210))}</p>
+          <div class="planet-library-metrics"><span>ORBIT <b>${num(motion.orbital_period_days, 0).toFixed(2)} d</b></span><span>TEQ <b>${esc(valueOf(hard.teq_k))} K</b></span><span>MASS <b>${esc(valueOf(hard.mass_earth))} M⊕</b></span></div>
+          <strong>OPEN PLANET PROFILE →</strong></div>
+      </button>`;
+    }).join('')}</div>`);
+  document.querySelectorAll('.planet-library-card').forEach(button => {
+    button.addEventListener('click', () => openWorld(button.dataset.planet));
+  });
+}
+
 async function openWorld(planetId) {
   mountOverlay(`${overlayToolbar(`${agentName(planetId)} / LOADING`, planetId.toUpperCase())}<div class="error-state">READING PERSONA, SAM AND EARTH MEMORY ARCHIVES...</div>`);
   try {
@@ -902,6 +925,7 @@ function renderWorld() {
   $(".overlay").innerHTML = `
     ${overlayToolbar(`${agentName(planet.planet_id)} / WORLD MODEL`, planet.display_name)}
     <section class="world-lab" style="--planet:${skin.color}">
+      <nav class="world-planet-nav" aria-label="Other planet profiles"><button class="world-back" type="button">← ALL PLANETS</button>${PLANET_IDS.map(id => `<button class="world-planet-link" type="button" data-planet="${esc(id)}" ${id === planet.planet_id ? 'aria-current="page"' : ''}>${esc(planetById(id).display_name || id)}</button>`).join('')}</nav>
       <section class="world-hero compact-hero">
         <div class="world-image">
           ${hero ? `<img src="${esc(hero)}" alt="">` : ""}
@@ -926,9 +950,12 @@ function renderWorld() {
           <img src="${esc(planet.surface_url || planet.material_url || "")}" alt="${esc(planet.display_name)} landscape">
         </section>
       </section>
+      <section class="world-extra"><div><span>PLANET DATA / SOURCE AS RECORDED</span><div class="world-facts"><p>STELLAR CLASS <b>${esc(valueOf(hard.star_class))}</b></p><p>ECCENTRICITY <b>${esc(valueOf(hard.eccentricity))}</b></p><p>HOST TEMPERATURE <b>${esc(valueOf(hard.teff_k))} K</b><small>${esc(hard.teff_k?.source || '')}</small></p><p>MASS / EARTH <b>${esc(valueOf(hard.mass_earth))}</b><small>${esc(hard.mass_earth?.source || '')}</small></p><p>EQUILIBRIUM TEMPERATURE <b>${esc(valueOf(hard.teq_k))} K</b><small>${esc(hard.teq_k?.source || '')}</small></p></div><small>${esc(hard.reference || '')}</small></div><div><span>FIVE-AXIS ODOUR MODEL / ARTISTIC INTERPRETATION</span><div class="world-axes">${['volatility','chemistry','intensity','valence','persistence'].map(axis => `<div><label>${esc(axis.toUpperCase())}</label><i><b style="width:${Math.max(0,Math.min(100,Number(planet.odour_axes?.[axis] || 0)*100))}%"></b></i><strong>${Number(planet.odour_axes?.[axis] || 0).toFixed(2)}</strong></div>`).join('')}</div><p>${esc(planet.earth_memory?.one_line || '')}</p></div></section>
     </section>`;
   $(".overlay-close")?.addEventListener("click", closeOverlay);
   $(".world-learn-more")?.addEventListener("click", event => openPosterWorld(event.currentTarget.dataset.planet));
+  $(".world-back")?.addEventListener("click", openPlanetLibrary);
+  document.querySelectorAll('.world-planet-link').forEach(button => button.addEventListener('click', () => openWorld(button.dataset.planet)));
 }
 
 function renderPosterWorld() {
